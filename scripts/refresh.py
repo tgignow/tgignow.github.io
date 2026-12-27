@@ -65,6 +65,8 @@ def main() -> None:
 
 ## Campus & Visa Guides
 {hub_md}
+- [Embed Live Boston Jobs SVG Badge](https://tgignow.com/api/embed)
+- [Stripe Climate Member (0.5% Carbon Removal)](https://climate.stripe.com/r0qfGU)
 
 ## Top 25 Active Verified Boston Student Roles
 
@@ -97,7 +99,7 @@ def main() -> None:
 <body>
   <h1>Greater Boston Student Jobs &amp; CPT/OPT Internships</h1>
   <p>Updated {html.escape(now)} · <strong>{len(jobs)}</strong> active verified listings · Powered by <a href="https://tgignow.com/">TGigNow Boston</a></p>
-  <div class="pills">{hub_html}</div>
+  <div class="pills">{hub_html}<a href="https://tgignow.com/api/embed">Embed Badge</a><a href="https://climate.stripe.com/r0qfGU">Stripe Climate</a></div>
   <table>
     <thead><tr><th>Employer</th><th>Role</th><th>Pay</th><th>MBTA Transit</th><th>Work Auth</th></tr></thead>
     <tbody>{''.join(html_rows)}</tbody>

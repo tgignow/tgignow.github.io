@@ -1,6 +1,6 @@
 # Greater Boston Student Jobs & CPT/OPT Internships (MBTA Verified Daily)
 
-> Live open mirror powered by **[TGigNow Boston](https://tgignow.com/)** · Last refreshed: `2026-12-27 18:15 UTC` · **185 active verified roles**
+> Live open mirror powered by **[TGigNow Boston](https://tgignow.com/)** · Last refreshed: `2026-12-28 23:00 UTC` · **185 active verified roles**
 
 ## Campus & Visa Guides
 - [Northeastern University (NEU)](https://tgignow.com/boston/northeastern-university-jobs)
